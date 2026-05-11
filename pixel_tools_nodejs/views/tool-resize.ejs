@@ -1,0 +1,29 @@
+<%- include("partials/header") %>
+<section class="tool-hero">
+  <p class="badge">Image Resizer</p>
+  <h1>Resize Image Online Free</h1>
+  <p class="lead">Resize your image without installing any app. Keep height empty to maintain aspect ratio.</p>
+</section>
+
+<section class="uploader">
+  <form class="tool-form" data-endpoint="/api/resize">
+    <label>Upload Image</label>
+    <input type="file" name="image" accept="image/*" required>
+    <div class="two">
+      <div>
+        <label>Width</label>
+        <input type="number" name="width" value="1200" min="50" max="6000">
+      </div>
+      <div>
+        <label>Height optional</label>
+        <input type="number" name="height" placeholder="Auto" min="50" max="6000">
+      </div>
+    </div>
+    <button class="btn" type="submit">Resize Now</button>
+  </form>
+  <div class="result-box" id="resultBox">
+    <h3>Your result will appear here</h3>
+    <p>Use it for thumbnails, websites and product images.</p>
+  </div>
+</section>
+<%- include("partials/footer") %>

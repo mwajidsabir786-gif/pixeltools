@@ -1,0 +1,26 @@
+<%- include("partials/header") %>
+<section class="tool-hero">
+  <p class="badge">Image Compressor</p>
+  <h1>Compress Image Online Free</h1>
+  <p class="lead">Upload JPG, PNG or WEBP and reduce file size while keeping good quality.</p>
+</section>
+
+<section class="uploader">
+  <form class="tool-form" data-endpoint="/api/compress">
+    <label>Upload Image</label>
+    <input type="file" name="image" accept="image/*" required>
+    <label>Quality: <span id="qualityText">70</span>%</label>
+    <input type="range" name="quality" min="30" max="95" value="70" oninput="qualityText.textContent=this.value">
+    <button class="btn" type="submit">Compress Now</button>
+  </form>
+  <div class="result-box" id="resultBox">
+    <h3>Your result will appear here</h3>
+    <p>Files auto-delete after some time for privacy.</p>
+  </div>
+</section>
+
+<section class="content">
+  <h2>About this image compressor</h2>
+  <p>This free image compressor helps bloggers, designers and online sellers reduce image size for faster websites and easy sharing.</p>
+</section>
+<%- include("partials/footer") %>

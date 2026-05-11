@@ -1,0 +1,26 @@
+<%- include("partials/header") %>
+<section class="tool-hero">
+  <p class="badge">Image Converter</p>
+  <h1>Convert Image Online Free</h1>
+  <p class="lead">Convert images to JPG, PNG, WEBP or AVIF in seconds.</p>
+</section>
+
+<section class="uploader">
+  <form class="tool-form" data-endpoint="/api/convert">
+    <label>Upload Image</label>
+    <input type="file" name="image" accept="image/*" required>
+    <label>Convert to</label>
+    <select name="format">
+      <option value="webp">WEBP</option>
+      <option value="jpg">JPG</option>
+      <option value="png">PNG</option>
+      <option value="avif">AVIF</option>
+    </select>
+    <button class="btn" type="submit">Convert Now</button>
+  </form>
+  <div class="result-box" id="resultBox">
+    <h3>Your result will appear here</h3>
+    <p>Perfect for web optimization and client previews.</p>
+  </div>
+</section>
+<%- include("partials/footer") %>
